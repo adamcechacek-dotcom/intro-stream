@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>BJB Olomouc – OBS</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="0;url=https://adamcechacek-dotcom.github.io/screen/?screen=obs">
+<style>html,body{margin:0;height:100%;background:#fff}</style>
+<script>
+// Zachová případné ?mode=, ?now=, ?freeze= atd.; screen=obs je pevně dané.
+(function () {
+  var p = new URLSearchParams(location.search);
+  p.set('screen', 'obs');
+  location.replace('https://adamcechacek-dotcom.github.io/screen/?' + p.toString() + location.hash);
+})();
+</script>
+</head>
+<body>
+<noscript><a href="https://adamcechacek-dotcom.github.io/screen/?screen=obs">Pokračovat na obrazovku</a></noscript>
+</body>
+</html>
